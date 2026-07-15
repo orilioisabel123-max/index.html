@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Bachelorette (Emily's Version) ✨</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="sparkles"></div>
+<header class="hero">
+<div class="hero-content">
+<p class="eyebrow">✨ A Disney Bachelorette Weekend ✨</p>
+<h1>
+The Bachelorette<br>
+<span>(Emily's Version)</span>
+</h1>
+<p class="subtitle">
+A weekend of magic and laughs to celebrate the bride
+</p>
+<p class="details">
+January 21–24, 2027<br>
+🏰 Walt Disney World Resort • Orlando, Florida
+</p>
+<div class="countdown">
+<div>
+<strong id="days">0</strong>
+<span>Days</span>
+</div>
+<div>
+<strong id="hours">0</strong>
+<span>Hours</span>
+</div>
+<div>
+<strong id="minutes">0</strong>
+<span>Minutes</span>
+</div>
+<div>
+<strong id="seconds">0</strong>
+<span>Seconds</span>
+</div>
+</div>
+<a href="#weekend" class="button">
+Enter the Magic ✨
+</a>
+</div>
+</header>
+<section id="weekend">
+<h2>The Weekend</h2>
+<div class="card">
+<h3>🏰 Where We're Staying</h3>
+<p>
+Disney's Saratoga Springs Resort & Spa
+</p>
+<p>
+Our magical home base for a weekend filled with memories, laughs, and celebrations for Emily.
+</p>
+</div>
+<div class="card">
+<h3>🎢 Disney Adventures</h3>
+<p>
+🏰 Magic Kingdom — castle moments, classic attractions, and unforgettable photos
+</p>
+<p>
+🌐 EPCOT — exploring, eating, drinking, and making memories
+</p>
+<p>
+🎟️ Park Hopper option available for extra magic
+</p>
+</div>
+</section>
+<section>
+<h2>The Bride Tribe</h2>
+<div class="tribe">
+<div class="person">💕 Sam</div>
+<div class="person">💕 Jess</div>
+<div class="person">💕 Shayna</div>
+<div class="person">💕 Hunter</div>
+</div>
+</section>
+<section>
+<h2>Dress Code</h2>
+<div class="card">
+<p>✨ Park Days — Disney magic meets comfort</p>
+<p>💖 Bride — Emily shines in white</p>
+<p>🖤 Dinner & Night Out — Chic and dressed up</p>
+</div>
+</section>
+<section>
+<h2>Packing List</h2>
+<div class="card">
+<ul>
+<li>☀️ Park outfits</li>
+<li>👟 Comfortable shoes</li>
+<li>🎀 Cute dinner outfit</li>
+<li>🕶️ Sunglasses</li>
+<li>🔋 Portable charger</li>
+<li>💧 Water bottle</li>
+<li>✨ Matching accessories</li>
+</ul>
+</div>
+</section>
+<section>
+<h2>Magical Memories</h2>
+<div class="card">
+<p>
+Add your shared Google Photos album here after the trip!
+</p>
+<a class="button" href="#">
+Photo Album
+</a>
+</div>
+</section>
+<section>
+<h2>RSVP</h2>
+<div class="card">
+<p>
+Ready to celebrate Emily's era?
+</p>
+<a class="button" href="#">
+RSVP
+</a>
+</div>
+</section>
+<footer>
+✨ The Bachelorette (Emily's Version) ✨
+<br>
+Made with love for Emily
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
